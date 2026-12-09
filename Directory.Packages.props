@@ -121,9 +121,9 @@
 
   <!-- NuGet packages -->
   <ItemGroup>
-    <PackageVersion Include="NuGet.Common" Version="7.9.0" />
-    <PackageVersion Include="NuGet.Packaging" Version="7.9.0" />
-    <PackageVersion Include="NuGet.Protocol" Version="7.9.0" />
+    <PackageVersion Include="NuGet.Common" Version="7.9.1" />
+    <PackageVersion Include="NuGet.Packaging" Version="7.9.1" />
+    <PackageVersion Include="NuGet.Protocol" Version="7.9.1" />
   </ItemGroup>
 
   <!-- Runtime packages -->
@@ -173,9 +173,9 @@
   <!-- Transitive dependencies - NuGet -->
   <ItemGroup>
     <PackageVersion Include="NuGet.Configuration" Version="8.0.0" />
-    <PackageVersion Include="NuGet.Frameworks" Version="8.0.0" />
+    <PackageVersion Include="NuGet.Frameworks" Version="8.0.1" />
     <PackageVersion Include="NuGet.Resolver" Version="8.0.0" />
-    <PackageVersion Include="NuGet.Versioning" Version="8.0.0" />
+    <PackageVersion Include="NuGet.Versioning" Version="8.0.1" />
   </ItemGroup>
 
   <!-- Transitive dependencies - System libraries -->
