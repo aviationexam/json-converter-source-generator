@@ -13,13 +13,13 @@
     <PackageVersion Include="Microsoft.CodeAnalysis.Workspaces.Common" Version="5.12.0" />
 
     <!-- Transitive dependencies of Microsoft.CodeAnalysis 5.12.0 (requires >= 10.0.10) -->
-    <PackageVersion Include="System.Composition" Version="11.0.0" />
-    <PackageVersion Include="System.Composition.AttributedModel" Version="11.0.0" />
-    <PackageVersion Include="System.Composition.Convention" Version="11.0.0" />
-    <PackageVersion Include="System.Composition.Hosting" Version="11.0.0" />
-    <PackageVersion Include="System.Composition.Runtime" Version="11.0.0" />
-    <PackageVersion Include="System.Composition.TypedParts" Version="11.0.0" />
-    <PackageVersion Include="System.Reflection.Metadata" Version="11.0.0" />
+    <PackageVersion Include="System.Composition" Version="11.0.1" />
+    <PackageVersion Include="System.Composition.AttributedModel" Version="11.0.1" />
+    <PackageVersion Include="System.Composition.Convention" Version="11.0.1" />
+    <PackageVersion Include="System.Composition.Hosting" Version="11.0.1" />
+    <PackageVersion Include="System.Composition.Runtime" Version="11.0.1" />
+    <PackageVersion Include="System.Composition.TypedParts" Version="11.0.1" />
+    <PackageVersion Include="System.Reflection.Metadata" Version="11.0.1" />
   </ItemGroup>
 
   <ItemGroup Condition="'$(TargetFramework)' == 'net10.0'">
@@ -30,13 +30,13 @@
     <PackageVersion Include="Microsoft.CodeAnalysis.Workspaces.Common" Version="5.12.0" />
 
     <!-- Transitive dependencies of Microsoft.CodeAnalysis 5.12.0 (requires >= 10.0.10) -->
-    <PackageVersion Include="System.Composition" Version="10.0.15" />
-    <PackageVersion Include="System.Composition.AttributedModel" Version="10.0.15" />
-    <PackageVersion Include="System.Composition.Convention" Version="10.0.15" />
-    <PackageVersion Include="System.Composition.Hosting" Version="10.0.15" />
-    <PackageVersion Include="System.Composition.Runtime" Version="10.0.15" />
-    <PackageVersion Include="System.Composition.TypedParts" Version="10.0.15" />
-    <PackageVersion Include="System.Reflection.Metadata" Version="10.0.15" />
+    <PackageVersion Include="System.Composition" Version="10.0.16" />
+    <PackageVersion Include="System.Composition.AttributedModel" Version="10.0.16" />
+    <PackageVersion Include="System.Composition.Convention" Version="10.0.16" />
+    <PackageVersion Include="System.Composition.Hosting" Version="10.0.16" />
+    <PackageVersion Include="System.Composition.Runtime" Version="10.0.16" />
+    <PackageVersion Include="System.Composition.TypedParts" Version="10.0.16" />
+    <PackageVersion Include="System.Reflection.Metadata" Version="10.0.16" />
   </ItemGroup>
 
   <ItemGroup Condition="'$(TargetFramework)' == 'net9.0'">
@@ -129,14 +129,14 @@
   <!-- Runtime packages -->
   <ItemGroup>
     <PackageVersion Include="System.ComponentModel.Annotations" Version="5.0.0" />
-    <PackageVersion Include="System.Formats.Asn1" Version="10.0.15" />
+    <PackageVersion Include="System.Formats.Asn1" Version="10.0.16" />
     <PackageVersion Include="ZLinq" Version="1.6.1" />
   </ItemGroup>
 
   <ItemGroup Condition="'$(MSBuildProjectName)' != 'Aviationexam.GeneratedJsonConverters.Abstractions.NetStandard'">
-    <PackageVersion Include="Microsoft.Bcl.AsyncInterfaces" Version="10.0.15" />
-    <PackageVersion Include="System.IO.Pipelines" Version="10.0.15" />
-    <PackageVersion Include="System.Text.Encodings.Web" Version="10.0.15" />
+    <PackageVersion Include="Microsoft.Bcl.AsyncInterfaces" Version="10.0.16" />
+    <PackageVersion Include="System.IO.Pipelines" Version="10.0.16" />
+    <PackageVersion Include="System.Text.Encodings.Web" Version="10.0.16" />
     <PackageVersion Include="System.Text.Json" Version="10.0.15" />
   </ItemGroup>
 
@@ -166,7 +166,7 @@
   <!-- Transitive dependencies - Testing platform -->
   <ItemGroup>
     <PackageVersion Include="Microsoft.ApplicationInsights" Version="2.23.0" />
-    <PackageVersion Include="Microsoft.DiaSymReader" Version="2.2.15" />
+    <PackageVersion Include="Microsoft.DiaSymReader" Version="2.2.16" />
     <PackageVersion Include="Microsoft.Extensions.DependencyModel" Version="8.0.2" />
   </ItemGroup>
 
@@ -204,13 +204,13 @@
   </ItemGroup>
 
   <ItemGroup Condition="'$(TargetFramework)' == 'net11.0'">
-    <PackageVersion Include="Microsoft.Bcl.Memory" Version="11.0.0" />
-    <PackageVersion Include="System.Collections.Immutable" Version="11.0.0" />
+    <PackageVersion Include="Microsoft.Bcl.Memory" Version="11.0.1" />
+    <PackageVersion Include="System.Collections.Immutable" Version="11.0.1" />
   </ItemGroup>
 
   <ItemGroup Condition="'$(TargetFramework)' == 'net10.0'">
-    <PackageVersion Include="Microsoft.Bcl.Memory" Version="10.0.15" />
-    <PackageVersion Include="System.Collections.Immutable" Version="10.0.15" />
+    <PackageVersion Include="Microsoft.Bcl.Memory" Version="10.0.16" />
+    <PackageVersion Include="System.Collections.Immutable" Version="10.0.16" />
   </ItemGroup>
 
   <ItemGroup Condition="'$(TargetFramework)' == 'net9.0'">
