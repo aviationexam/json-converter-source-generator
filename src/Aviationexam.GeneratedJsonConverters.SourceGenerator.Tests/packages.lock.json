@@ -384,11 +384,11 @@
       },
       "NuGet.Configuration": {
         "type": "CentralTransitive",
-        "requested": "[8.0.0, )",
-        "resolved": "8.0.0",
-        "contentHash": "YNG4NbWKZCr2p9gc93RjxPYIOMdREBpohENr2bOV7l+K6QoQttMz2Nq27cIXOWhDVq8TGYUMyS4ljUwtYoHkbw==",
+        "requested": "[8.0.1, )",
+        "resolved": "8.0.1",
+        "contentHash": "FZaz3GWjlzH7KfM7EeJqNDnL7joDjTVuVodOnAYkcT6w+fglZ87qXi7RDaIwXbHPE00MFzVARCOiEp8mIAK7kw==",
         "dependencies": {
-          "NuGet.Common": "8.0.0",
+          "NuGet.Common": "8.0.1",
           "System.Security.Cryptography.ProtectedData": "8.0.0"
         }
       },
@@ -400,11 +400,11 @@
       },
       "NuGet.Resolver": {
         "type": "CentralTransitive",
-        "requested": "[8.0.0, )",
-        "resolved": "8.0.0",
-        "contentHash": "GVoiMm3tOXdhAOfPZgP7PvmL3/8uy9a2OT5Iq0xH0U1pezkcYBYVcU4sW80VIXxKTzdKOKE524GogpoWQrhcjg==",
+        "requested": "[8.0.1, )",
+        "resolved": "8.0.1",
+        "contentHash": "nMXomFLZUvwk5diJ6L866JwTiup6fB8QDzAYj5eNIMFYJaDPbcBzrqKuWeTMezd4rDFLmScwN1lhu43HPHetQA==",
         "dependencies": {
-          "NuGet.Protocol": "8.0.0"
+          "NuGet.Protocol": "8.0.1"
         }
       },
       "NuGet.Versioning": {
@@ -951,11 +951,11 @@
       },
       "NuGet.Configuration": {
         "type": "CentralTransitive",
-        "requested": "[8.0.0, )",
-        "resolved": "8.0.0",
-        "contentHash": "YNG4NbWKZCr2p9gc93RjxPYIOMdREBpohENr2bOV7l+K6QoQttMz2Nq27cIXOWhDVq8TGYUMyS4ljUwtYoHkbw==",
+        "requested": "[8.0.1, )",
+        "resolved": "8.0.1",
+        "contentHash": "FZaz3GWjlzH7KfM7EeJqNDnL7joDjTVuVodOnAYkcT6w+fglZ87qXi7RDaIwXbHPE00MFzVARCOiEp8mIAK7kw==",
         "dependencies": {
-          "NuGet.Common": "8.0.0",
+          "NuGet.Common": "8.0.1",
           "System.Security.Cryptography.ProtectedData": "8.0.0"
         }
       },
@@ -967,11 +967,11 @@
       },
       "NuGet.Resolver": {
         "type": "CentralTransitive",
-        "requested": "[8.0.0, )",
-        "resolved": "8.0.0",
-        "contentHash": "GVoiMm3tOXdhAOfPZgP7PvmL3/8uy9a2OT5Iq0xH0U1pezkcYBYVcU4sW80VIXxKTzdKOKE524GogpoWQrhcjg==",
+        "requested": "[8.0.1, )",
+        "resolved": "8.0.1",
+        "contentHash": "nMXomFLZUvwk5diJ6L866JwTiup6fB8QDzAYj5eNIMFYJaDPbcBzrqKuWeTMezd4rDFLmScwN1lhu43HPHetQA==",
         "dependencies": {
-          "NuGet.Protocol": "8.0.0"
+          "NuGet.Protocol": "8.0.1"
         }
       },
       "NuGet.Versioning": {
@@ -1542,11 +1542,11 @@
       },
       "NuGet.Configuration": {
         "type": "CentralTransitive",
-        "requested": "[8.0.0, )",
-        "resolved": "8.0.0",
-        "contentHash": "YNG4NbWKZCr2p9gc93RjxPYIOMdREBpohENr2bOV7l+K6QoQttMz2Nq27cIXOWhDVq8TGYUMyS4ljUwtYoHkbw==",
+        "requested": "[8.0.1, )",
+        "resolved": "8.0.1",
+        "contentHash": "FZaz3GWjlzH7KfM7EeJqNDnL7joDjTVuVodOnAYkcT6w+fglZ87qXi7RDaIwXbHPE00MFzVARCOiEp8mIAK7kw==",
         "dependencies": {
-          "NuGet.Common": "8.0.0"
+          "NuGet.Common": "8.0.1"
         }
       },
       "NuGet.Frameworks": {
@@ -1557,11 +1557,11 @@
       },
       "NuGet.Resolver": {
         "type": "CentralTransitive",
-        "requested": "[8.0.0, )",
-        "resolved": "8.0.0",
-        "contentHash": "GVoiMm3tOXdhAOfPZgP7PvmL3/8uy9a2OT5Iq0xH0U1pezkcYBYVcU4sW80VIXxKTzdKOKE524GogpoWQrhcjg==",
+        "requested": "[8.0.1, )",
+        "resolved": "8.0.1",
+        "contentHash": "nMXomFLZUvwk5diJ6L866JwTiup6fB8QDzAYj5eNIMFYJaDPbcBzrqKuWeTMezd4rDFLmScwN1lhu43HPHetQA==",
         "dependencies": {
-          "NuGet.Protocol": "8.0.0"
+          "NuGet.Protocol": "8.0.1"
         }
       },
       "NuGet.Versioning": {
@@ -2125,11 +2125,11 @@
       },
       "NuGet.Configuration": {
         "type": "CentralTransitive",
-        "requested": "[8.0.0, )",
-        "resolved": "8.0.0",
-        "contentHash": "YNG4NbWKZCr2p9gc93RjxPYIOMdREBpohENr2bOV7l+K6QoQttMz2Nq27cIXOWhDVq8TGYUMyS4ljUwtYoHkbw==",
+        "requested": "[8.0.1, )",
+        "resolved": "8.0.1",
+        "contentHash": "FZaz3GWjlzH7KfM7EeJqNDnL7joDjTVuVodOnAYkcT6w+fglZ87qXi7RDaIwXbHPE00MFzVARCOiEp8mIAK7kw==",
         "dependencies": {
-          "NuGet.Common": "8.0.0"
+          "NuGet.Common": "8.0.1"
         }
       },
       "NuGet.Frameworks": {
@@ -2140,11 +2140,11 @@
       },
       "NuGet.Resolver": {
         "type": "CentralTransitive",
-        "requested": "[8.0.0, )",
-        "resolved": "8.0.0",
-        "contentHash": "GVoiMm3tOXdhAOfPZgP7PvmL3/8uy9a2OT5Iq0xH0U1pezkcYBYVcU4sW80VIXxKTzdKOKE524GogpoWQrhcjg==",
+        "requested": "[8.0.1, )",
+        "resolved": "8.0.1",
+        "contentHash": "nMXomFLZUvwk5diJ6L866JwTiup6fB8QDzAYj5eNIMFYJaDPbcBzrqKuWeTMezd4rDFLmScwN1lhu43HPHetQA==",
         "dependencies": {
-          "NuGet.Protocol": "8.0.0"
+          "NuGet.Protocol": "8.0.1"
         }
       },
       "NuGet.Versioning": {
