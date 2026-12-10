@@ -172,9 +172,9 @@
 
   <!-- Transitive dependencies - NuGet -->
   <ItemGroup>
-    <PackageVersion Include="NuGet.Configuration" Version="8.0.0" />
+    <PackageVersion Include="NuGet.Configuration" Version="8.0.1" />
     <PackageVersion Include="NuGet.Frameworks" Version="8.0.1" />
-    <PackageVersion Include="NuGet.Resolver" Version="8.0.0" />
+    <PackageVersion Include="NuGet.Resolver" Version="8.0.1" />
     <PackageVersion Include="NuGet.Versioning" Version="8.0.1" />
   </ItemGroup>
 
