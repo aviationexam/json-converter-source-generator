@@ -137,7 +137,7 @@
     <PackageVersion Include="Microsoft.Bcl.AsyncInterfaces" Version="10.0.16" />
     <PackageVersion Include="System.IO.Pipelines" Version="10.0.16" />
     <PackageVersion Include="System.Text.Encodings.Web" Version="10.0.16" />
-    <PackageVersion Include="System.Text.Json" Version="10.0.15" />
+    <PackageVersion Include="System.Text.Json" Version="10.0.16" />
   </ItemGroup>
 
   <!-- Lowest patched System.Text.Json 8.0, so netstandard2.0 consumers that pin 8.0.x are not forced to 10.0 -->
@@ -229,7 +229,7 @@
     <PackageVersion Update="System.Formats.Asn1" Version="11.0.0" />
     <PackageVersion Update="System.IO.Pipelines" Version="11.0.0" />
     <PackageVersion Update="System.Text.Encodings.Web" Version="11.0.0" />
-    <PackageVersion Update="System.Text.Json" Version="11.0.0" />
+    <PackageVersion Update="System.Text.Json" Version="11.0.1" />
   </ItemGroup>
 
   <!-- Verify 33.4.0+ requires Microsoft.Bcl.AsyncInterfaces >= 11.0.0 on .NET Framework -->
