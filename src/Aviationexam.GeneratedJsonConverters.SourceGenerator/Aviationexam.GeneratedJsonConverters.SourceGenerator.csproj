@@ -53,6 +53,10 @@
     <ProjectReference Include="..\Aviationexam.GeneratedJsonConverters.Abstractions\Aviationexam.GeneratedJsonConverters.Abstractions.csproj" Aliases="Abstractions" Condition="'$(TargetFramework)' != 'netstandard2.0'" />
   </ItemGroup>
 
+  <PropertyGroup Condition="'$(TargetFramework)' == 'netstandard2.0'">
+    <DefineConstants>$(DefineConstants);AVI_EJC_SOURCE_GENERATOR</DefineConstants>
+  </PropertyGroup>
+
   <ItemGroup Condition="'$(TargetFramework)' == 'netstandard2.0'">
     <!-- Compiled in, because the generator uses these types itself while running inside the compiler -->
     <Compile Include="..\Aviationexam.GeneratedJsonConverters.Abstractions\Attributes\DisableEnumJsonConverterAttribute.cs" Link="Abstractions\DisableEnumJsonConverterAttribute.cs" />
