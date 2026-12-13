@@ -227,8 +227,8 @@
   <ItemGroup Condition="'$(TargetFramework)' == 'net11.0'">
     <PackageVersion Update="Microsoft.Bcl.AsyncInterfaces" Version="11.0.0" />
     <PackageVersion Update="System.Formats.Asn1" Version="11.0.0" />
-    <PackageVersion Update="System.IO.Pipelines" Version="11.0.0" />
-    <PackageVersion Update="System.Text.Encodings.Web" Version="11.0.0" />
+    <PackageVersion Update="System.IO.Pipelines" Version="11.0.1" />
+    <PackageVersion Update="System.Text.Encodings.Web" Version="11.0.1" />
     <PackageVersion Update="System.Text.Json" Version="11.0.1" />
   </ItemGroup>
 
