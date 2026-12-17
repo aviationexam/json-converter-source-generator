@@ -174,9 +174,9 @@
       },
       "Argon": {
         "type": "CentralTransitive",
-        "requested": "[0.38.2, )",
-        "resolved": "0.38.2",
-        "contentHash": "9VbAuN/j1KX0E2OVibwK1kZCIBul6Oa2K7VFE2UNVBLHD290HTpiF9T3sbEUH0u+iBipK/6VQE8lpGDC6g8cWA=="
+        "requested": "[0.39.0, )",
+        "resolved": "0.39.0",
+        "contentHash": "TqKpPtc+LKDGnf1G5xLHQ3ZSKStRqAUbKRAkJrt2MF0mDUiYxDXsVBDkHKflUX8OTCRV9ivc7HPS8zcKFnMGUg=="
       },
       "DiffEngine": {
         "type": "CentralTransitive",
@@ -729,9 +729,9 @@
       },
       "Argon": {
         "type": "CentralTransitive",
-        "requested": "[0.38.2, )",
-        "resolved": "0.38.2",
-        "contentHash": "9VbAuN/j1KX0E2OVibwK1kZCIBul6Oa2K7VFE2UNVBLHD290HTpiF9T3sbEUH0u+iBipK/6VQE8lpGDC6g8cWA=="
+        "requested": "[0.39.0, )",
+        "resolved": "0.39.0",
+        "contentHash": "TqKpPtc+LKDGnf1G5xLHQ3ZSKStRqAUbKRAkJrt2MF0mDUiYxDXsVBDkHKflUX8OTCRV9ivc7HPS8zcKFnMGUg=="
       },
       "DiffEngine": {
         "type": "CentralTransitive",
@@ -1287,9 +1287,9 @@
       },
       "Argon": {
         "type": "CentralTransitive",
-        "requested": "[0.38.2, )",
-        "resolved": "0.38.2",
-        "contentHash": "9VbAuN/j1KX0E2OVibwK1kZCIBul6Oa2K7VFE2UNVBLHD290HTpiF9T3sbEUH0u+iBipK/6VQE8lpGDC6g8cWA=="
+        "requested": "[0.39.0, )",
+        "resolved": "0.39.0",
+        "contentHash": "TqKpPtc+LKDGnf1G5xLHQ3ZSKStRqAUbKRAkJrt2MF0mDUiYxDXsVBDkHKflUX8OTCRV9ivc7HPS8zcKFnMGUg=="
       },
       "DiffEngine": {
         "type": "CentralTransitive",
@@ -1871,9 +1871,9 @@
       },
       "Argon": {
         "type": "CentralTransitive",
-        "requested": "[0.38.2, )",
-        "resolved": "0.38.2",
-        "contentHash": "9VbAuN/j1KX0E2OVibwK1kZCIBul6Oa2K7VFE2UNVBLHD290HTpiF9T3sbEUH0u+iBipK/6VQE8lpGDC6g8cWA=="
+        "requested": "[0.39.0, )",
+        "resolved": "0.39.0",
+        "contentHash": "TqKpPtc+LKDGnf1G5xLHQ3ZSKStRqAUbKRAkJrt2MF0mDUiYxDXsVBDkHKflUX8OTCRV9ivc7HPS8zcKFnMGUg=="
       },
       "DiffEngine": {
         "type": "CentralTransitive",
