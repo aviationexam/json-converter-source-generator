@@ -186,9 +186,9 @@
       },
       "Argon": {
         "type": "CentralTransitive",
-        "requested": "[0.39.0, )",
-        "resolved": "0.39.0",
-        "contentHash": "TqKpPtc+LKDGnf1G5xLHQ3ZSKStRqAUbKRAkJrt2MF0mDUiYxDXsVBDkHKflUX8OTCRV9ivc7HPS8zcKFnMGUg==",
+        "requested": "[0.41.0, )",
+        "resolved": "0.41.0",
+        "contentHash": "jrWZaf4JFtxFuUQJ7h2/kLTs3pRvlw1uFPQ+Btk0SQKR5U7kYh1482qjv2eTR2QPqZyih0k0bqWZyPSLANcu/A==",
         "dependencies": {
           "System.Buffers": "4.6.1",
           "System.Collections.Immutable": "8.0.0",
@@ -510,9 +510,9 @@
       },
       "Argon": {
         "type": "CentralTransitive",
-        "requested": "[0.39.0, )",
-        "resolved": "0.39.0",
-        "contentHash": "TqKpPtc+LKDGnf1G5xLHQ3ZSKStRqAUbKRAkJrt2MF0mDUiYxDXsVBDkHKflUX8OTCRV9ivc7HPS8zcKFnMGUg=="
+        "requested": "[0.41.0, )",
+        "resolved": "0.41.0",
+        "contentHash": "jrWZaf4JFtxFuUQJ7h2/kLTs3pRvlw1uFPQ+Btk0SQKR5U7kYh1482qjv2eTR2QPqZyih0k0bqWZyPSLANcu/A=="
       },
       "DiffEngine": {
         "type": "CentralTransitive",
@@ -767,9 +767,9 @@
       },
       "Argon": {
         "type": "CentralTransitive",
-        "requested": "[0.39.0, )",
-        "resolved": "0.39.0",
-        "contentHash": "TqKpPtc+LKDGnf1G5xLHQ3ZSKStRqAUbKRAkJrt2MF0mDUiYxDXsVBDkHKflUX8OTCRV9ivc7HPS8zcKFnMGUg=="
+        "requested": "[0.41.0, )",
+        "resolved": "0.41.0",
+        "contentHash": "jrWZaf4JFtxFuUQJ7h2/kLTs3pRvlw1uFPQ+Btk0SQKR5U7kYh1482qjv2eTR2QPqZyih0k0bqWZyPSLANcu/A=="
       },
       "DiffEngine": {
         "type": "CentralTransitive",
@@ -1030,9 +1030,9 @@
       },
       "Argon": {
         "type": "CentralTransitive",
-        "requested": "[0.39.0, )",
-        "resolved": "0.39.0",
-        "contentHash": "TqKpPtc+LKDGnf1G5xLHQ3ZSKStRqAUbKRAkJrt2MF0mDUiYxDXsVBDkHKflUX8OTCRV9ivc7HPS8zcKFnMGUg=="
+        "requested": "[0.41.0, )",
+        "resolved": "0.41.0",
+        "contentHash": "jrWZaf4JFtxFuUQJ7h2/kLTs3pRvlw1uFPQ+Btk0SQKR5U7kYh1482qjv2eTR2QPqZyih0k0bqWZyPSLANcu/A=="
       },
       "DiffEngine": {
         "type": "CentralTransitive",
@@ -1287,9 +1287,9 @@
       },
       "Argon": {
         "type": "CentralTransitive",
-        "requested": "[0.39.0, )",
-        "resolved": "0.39.0",
-        "contentHash": "TqKpPtc+LKDGnf1G5xLHQ3ZSKStRqAUbKRAkJrt2MF0mDUiYxDXsVBDkHKflUX8OTCRV9ivc7HPS8zcKFnMGUg=="
+        "requested": "[0.41.0, )",
+        "resolved": "0.41.0",
+        "contentHash": "jrWZaf4JFtxFuUQJ7h2/kLTs3pRvlw1uFPQ+Btk0SQKR5U7kYh1482qjv2eTR2QPqZyih0k0bqWZyPSLANcu/A=="
       },
       "DiffEngine": {
         "type": "CentralTransitive",
