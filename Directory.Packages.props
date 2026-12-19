@@ -106,7 +106,7 @@
     <PackageVersion Include="Microsoft.Testing.Platform.MSBuild" Version="2.5.3" />
     <PackageVersion Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" />
 
-    <PackageVersion Include="Verify" Version="33.9.0" />
+    <PackageVersion Include="Verify" Version="33.9.4" />
     <PackageVersion Include="Verify.SourceGenerators" Version="2.5.0" />
     <PackageVersion Include="Verify.XunitV3" Version="33.3.3" />
 
@@ -134,7 +134,7 @@
   </ItemGroup>
 
   <ItemGroup Condition="'$(MSBuildProjectName)' != 'Aviationexam.GeneratedJsonConverters.Abstractions.NetStandard'">
-    <PackageVersion Include="Microsoft.Bcl.AsyncInterfaces" Version="10.0.16" />
+    <PackageVersion Include="Microsoft.Bcl.AsyncInterfaces" Version="10.0.16" Condition="'$(TargetFramework)' != 'net472'" />
     <PackageVersion Include="System.IO.Pipelines" Version="10.0.16" />
     <PackageVersion Include="System.Text.Encodings.Web" Version="10.0.16" />
     <PackageVersion Include="System.Text.Json" Version="10.0.16" />
@@ -245,9 +245,9 @@
     <PackageVersion Update="System.Text.Json" Version="9.0.23" />
   </ItemGroup>
 
-  <!-- Verify 33.4.0+ requires Microsoft.Bcl.AsyncInterfaces >= 11.0.0 on .NET Framework -->
+  <!-- Verify requires Microsoft.Bcl.AsyncInterfaces 11.0.1 or later on .NET Framework. -->
   <ItemGroup Condition="'$(TargetFramework)' == 'net472'">
-    <PackageVersion Update="Microsoft.Bcl.AsyncInterfaces" Version="11.0.0" />
+    <PackageVersion Include="Microsoft.Bcl.AsyncInterfaces" Version="11.0.1" />
   </ItemGroup>
 
 </Project>
