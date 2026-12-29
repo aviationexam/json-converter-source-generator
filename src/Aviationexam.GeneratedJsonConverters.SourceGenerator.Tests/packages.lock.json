@@ -403,9 +403,9 @@
       },
       "SimpleInfoName": {
         "type": "CentralTransitive",
-        "requested": "[3.2.1, )",
-        "resolved": "3.2.1",
-        "contentHash": "s6wdkw1k6PlFVLU3tNI1z1N7pljbUSQ6bB8RY4WYzdkVSx3w32uFhuRdbxuEcbqgSjf3FZwAlhy/zdfH5NWKrg=="
+        "requested": "[3.2.2, )",
+        "resolved": "3.2.2",
+        "contentHash": "nBnZw7S5iX/vCm1f0kSHUrwvr3MOBina630e8xBy7WsUZNz8IahUuc6M7gmgEeQ34qf69xerVnUDOF071n+vDQ=="
       },
       "System.ComponentModel.Composition": {
         "type": "CentralTransitive",
@@ -958,9 +958,9 @@
       },
       "SimpleInfoName": {
         "type": "CentralTransitive",
-        "requested": "[3.2.1, )",
-        "resolved": "3.2.1",
-        "contentHash": "s6wdkw1k6PlFVLU3tNI1z1N7pljbUSQ6bB8RY4WYzdkVSx3w32uFhuRdbxuEcbqgSjf3FZwAlhy/zdfH5NWKrg=="
+        "requested": "[3.2.2, )",
+        "resolved": "3.2.2",
+        "contentHash": "nBnZw7S5iX/vCm1f0kSHUrwvr3MOBina630e8xBy7WsUZNz8IahUuc6M7gmgEeQ34qf69xerVnUDOF071n+vDQ=="
       },
       "System.ComponentModel.Composition": {
         "type": "CentralTransitive",
@@ -1532,9 +1532,9 @@
       },
       "SimpleInfoName": {
         "type": "CentralTransitive",
-        "requested": "[3.2.1, )",
-        "resolved": "3.2.1",
-        "contentHash": "s6wdkw1k6PlFVLU3tNI1z1N7pljbUSQ6bB8RY4WYzdkVSx3w32uFhuRdbxuEcbqgSjf3FZwAlhy/zdfH5NWKrg=="
+        "requested": "[3.2.2, )",
+        "resolved": "3.2.2",
+        "contentHash": "nBnZw7S5iX/vCm1f0kSHUrwvr3MOBina630e8xBy7WsUZNz8IahUuc6M7gmgEeQ34qf69xerVnUDOF071n+vDQ=="
       },
       "System.Collections.Immutable": {
         "type": "CentralTransitive",
@@ -2099,9 +2099,9 @@
       },
       "SimpleInfoName": {
         "type": "CentralTransitive",
-        "requested": "[3.2.1, )",
-        "resolved": "3.2.1",
-        "contentHash": "s6wdkw1k6PlFVLU3tNI1z1N7pljbUSQ6bB8RY4WYzdkVSx3w32uFhuRdbxuEcbqgSjf3FZwAlhy/zdfH5NWKrg=="
+        "requested": "[3.2.2, )",
+        "resolved": "3.2.2",
+        "contentHash": "nBnZw7S5iX/vCm1f0kSHUrwvr3MOBina630e8xBy7WsUZNz8IahUuc6M7gmgEeQ34qf69xerVnUDOF071n+vDQ=="
       },
       "System.ComponentModel.Composition": {
         "type": "CentralTransitive",
