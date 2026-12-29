@@ -195,9 +195,9 @@
       },
       "EmptyFiles": {
         "type": "CentralTransitive",
-        "requested": "[8.20.1, )",
-        "resolved": "8.20.1",
-        "contentHash": "0YgQ3Tg88fwTk+5hqouvTEb4L4ca8wdeCXfC+e1dMtjH6V2lQERi3M54XeDTApfzHXE50re7jTyUP3yBZBVSoA=="
+        "requested": "[8.20.2, )",
+        "resolved": "8.20.2",
+        "contentHash": "tarxzmHKq1Hl5KKD3aWP6CNTEZyqpdYx4pdC60xbGk/i6EcdT86a1Xzf5Di2Bw3V5feABqOf8C3iGdrvhXSx1Q=="
       },
       "Humanizer.Core": {
         "type": "CentralTransitive",
@@ -750,9 +750,9 @@
       },
       "EmptyFiles": {
         "type": "CentralTransitive",
-        "requested": "[8.20.1, )",
-        "resolved": "8.20.1",
-        "contentHash": "0YgQ3Tg88fwTk+5hqouvTEb4L4ca8wdeCXfC+e1dMtjH6V2lQERi3M54XeDTApfzHXE50re7jTyUP3yBZBVSoA=="
+        "requested": "[8.20.2, )",
+        "resolved": "8.20.2",
+        "contentHash": "tarxzmHKq1Hl5KKD3aWP6CNTEZyqpdYx4pdC60xbGk/i6EcdT86a1Xzf5Di2Bw3V5feABqOf8C3iGdrvhXSx1Q=="
       },
       "Humanizer.Core": {
         "type": "CentralTransitive",
@@ -1308,9 +1308,9 @@
       },
       "EmptyFiles": {
         "type": "CentralTransitive",
-        "requested": "[8.20.1, )",
-        "resolved": "8.20.1",
-        "contentHash": "0YgQ3Tg88fwTk+5hqouvTEb4L4ca8wdeCXfC+e1dMtjH6V2lQERi3M54XeDTApfzHXE50re7jTyUP3yBZBVSoA=="
+        "requested": "[8.20.2, )",
+        "resolved": "8.20.2",
+        "contentHash": "tarxzmHKq1Hl5KKD3aWP6CNTEZyqpdYx4pdC60xbGk/i6EcdT86a1Xzf5Di2Bw3V5feABqOf8C3iGdrvhXSx1Q=="
       },
       "Humanizer.Core": {
         "type": "CentralTransitive",
@@ -1892,9 +1892,9 @@
       },
       "EmptyFiles": {
         "type": "CentralTransitive",
-        "requested": "[8.20.1, )",
-        "resolved": "8.20.1",
-        "contentHash": "0YgQ3Tg88fwTk+5hqouvTEb4L4ca8wdeCXfC+e1dMtjH6V2lQERi3M54XeDTApfzHXE50re7jTyUP3yBZBVSoA=="
+        "requested": "[8.20.2, )",
+        "resolved": "8.20.2",
+        "contentHash": "tarxzmHKq1Hl5KKD3aWP6CNTEZyqpdYx4pdC60xbGk/i6EcdT86a1Xzf5Di2Bw3V5feABqOf8C3iGdrvhXSx1Q=="
       },
       "Humanizer.Core": {
         "type": "CentralTransitive",
