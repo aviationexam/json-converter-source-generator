@@ -180,11 +180,11 @@
       },
       "DiffEngine": {
         "type": "CentralTransitive",
-        "requested": "[21.2.4, )",
-        "resolved": "21.2.4",
-        "contentHash": "Ay8kIIdaMM3FtRKEBZ3XdvFVtO3CjYqnOKO6AyGecb6gTSGuYiYHRkawHVZSz9VLLYzuDGaFw6xYXyMgM0WOAQ==",
+        "requested": "[21.3.0, )",
+        "resolved": "21.3.0",
+        "contentHash": "LOjRl82e8oD12aaq58XJpnurb3QjiAEwwEKflL5QMXlqQisHc7pHfaDY3CkdXlFNM5J7UIY0wOEzHuR4Ke/w8A==",
         "dependencies": {
-          "EmptyFiles": "8.20.1"
+          "EmptyFiles": "8.20.2"
         }
       },
       "DiffPlex": {
@@ -735,11 +735,11 @@
       },
       "DiffEngine": {
         "type": "CentralTransitive",
-        "requested": "[21.2.4, )",
-        "resolved": "21.2.4",
-        "contentHash": "Ay8kIIdaMM3FtRKEBZ3XdvFVtO3CjYqnOKO6AyGecb6gTSGuYiYHRkawHVZSz9VLLYzuDGaFw6xYXyMgM0WOAQ==",
+        "requested": "[21.3.0, )",
+        "resolved": "21.3.0",
+        "contentHash": "LOjRl82e8oD12aaq58XJpnurb3QjiAEwwEKflL5QMXlqQisHc7pHfaDY3CkdXlFNM5J7UIY0wOEzHuR4Ke/w8A==",
         "dependencies": {
-          "EmptyFiles": "8.20.1"
+          "EmptyFiles": "8.20.2"
         }
       },
       "DiffPlex": {
@@ -1293,11 +1293,11 @@
       },
       "DiffEngine": {
         "type": "CentralTransitive",
-        "requested": "[21.2.4, )",
-        "resolved": "21.2.4",
-        "contentHash": "Ay8kIIdaMM3FtRKEBZ3XdvFVtO3CjYqnOKO6AyGecb6gTSGuYiYHRkawHVZSz9VLLYzuDGaFw6xYXyMgM0WOAQ==",
+        "requested": "[21.3.0, )",
+        "resolved": "21.3.0",
+        "contentHash": "LOjRl82e8oD12aaq58XJpnurb3QjiAEwwEKflL5QMXlqQisHc7pHfaDY3CkdXlFNM5J7UIY0wOEzHuR4Ke/w8A==",
         "dependencies": {
-          "EmptyFiles": "8.20.1"
+          "EmptyFiles": "8.20.2"
         }
       },
       "DiffPlex": {
@@ -1877,11 +1877,11 @@
       },
       "DiffEngine": {
         "type": "CentralTransitive",
-        "requested": "[21.2.4, )",
-        "resolved": "21.2.4",
-        "contentHash": "Ay8kIIdaMM3FtRKEBZ3XdvFVtO3CjYqnOKO6AyGecb6gTSGuYiYHRkawHVZSz9VLLYzuDGaFw6xYXyMgM0WOAQ==",
+        "requested": "[21.3.0, )",
+        "resolved": "21.3.0",
+        "contentHash": "LOjRl82e8oD12aaq58XJpnurb3QjiAEwwEKflL5QMXlqQisHc7pHfaDY3CkdXlFNM5J7UIY0wOEzHuR4Ke/w8A==",
         "dependencies": {
-          "EmptyFiles": "8.20.1"
+          "EmptyFiles": "8.20.2"
         }
       },
       "DiffPlex": {
