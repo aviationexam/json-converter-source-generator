@@ -125,6 +125,11 @@
           "xunit.v3.core.mtp-v2": "[4.0.4]"
         }
       },
+      "Microsoft.Bcl.HashCode": {
+        "type": "Transitive",
+        "resolved": "6.0.0",
+        "contentHash": "GI4jcoi6eC9ZhNOQylIBaWOQjyGaR8T6N3tC1u8p3EXfndLCVNNWa+Zp+ocjvvS3kNBN09Zma2HXL0ezO0dRfw=="
+      },
       "Microsoft.NETFramework.ReferenceAssemblies.net472": {
         "type": "Transitive",
         "resolved": "1.0.3",
@@ -186,10 +191,11 @@
       },
       "Argon": {
         "type": "CentralTransitive",
-        "requested": "[0.41.0, )",
-        "resolved": "0.41.0",
-        "contentHash": "jrWZaf4JFtxFuUQJ7h2/kLTs3pRvlw1uFPQ+Btk0SQKR5U7kYh1482qjv2eTR2QPqZyih0k0bqWZyPSLANcu/A==",
+        "requested": "[0.42.0, )",
+        "resolved": "0.42.0",
+        "contentHash": "s82tGUIDwmgOtHcOlcijE/Gf2NbmB8pjOPwdWwpTCTO5Rda7/DGeAkhoGnjKM39sUAfY848Pe2GntLtvLHCiZw==",
         "dependencies": {
+          "Microsoft.Bcl.HashCode": "6.0.0",
           "System.Buffers": "4.6.1",
           "System.Collections.Immutable": "8.0.0",
           "System.Memory": "4.6.3"
@@ -510,9 +516,9 @@
       },
       "Argon": {
         "type": "CentralTransitive",
-        "requested": "[0.41.0, )",
-        "resolved": "0.41.0",
-        "contentHash": "jrWZaf4JFtxFuUQJ7h2/kLTs3pRvlw1uFPQ+Btk0SQKR5U7kYh1482qjv2eTR2QPqZyih0k0bqWZyPSLANcu/A=="
+        "requested": "[0.42.0, )",
+        "resolved": "0.42.0",
+        "contentHash": "s82tGUIDwmgOtHcOlcijE/Gf2NbmB8pjOPwdWwpTCTO5Rda7/DGeAkhoGnjKM39sUAfY848Pe2GntLtvLHCiZw=="
       },
       "DiffEngine": {
         "type": "CentralTransitive",
@@ -767,9 +773,9 @@
       },
       "Argon": {
         "type": "CentralTransitive",
-        "requested": "[0.41.0, )",
-        "resolved": "0.41.0",
-        "contentHash": "jrWZaf4JFtxFuUQJ7h2/kLTs3pRvlw1uFPQ+Btk0SQKR5U7kYh1482qjv2eTR2QPqZyih0k0bqWZyPSLANcu/A=="
+        "requested": "[0.42.0, )",
+        "resolved": "0.42.0",
+        "contentHash": "s82tGUIDwmgOtHcOlcijE/Gf2NbmB8pjOPwdWwpTCTO5Rda7/DGeAkhoGnjKM39sUAfY848Pe2GntLtvLHCiZw=="
       },
       "DiffEngine": {
         "type": "CentralTransitive",
@@ -1030,9 +1036,9 @@
       },
       "Argon": {
         "type": "CentralTransitive",
-        "requested": "[0.41.0, )",
-        "resolved": "0.41.0",
-        "contentHash": "jrWZaf4JFtxFuUQJ7h2/kLTs3pRvlw1uFPQ+Btk0SQKR5U7kYh1482qjv2eTR2QPqZyih0k0bqWZyPSLANcu/A=="
+        "requested": "[0.42.0, )",
+        "resolved": "0.42.0",
+        "contentHash": "s82tGUIDwmgOtHcOlcijE/Gf2NbmB8pjOPwdWwpTCTO5Rda7/DGeAkhoGnjKM39sUAfY848Pe2GntLtvLHCiZw=="
       },
       "DiffEngine": {
         "type": "CentralTransitive",
@@ -1287,9 +1293,9 @@
       },
       "Argon": {
         "type": "CentralTransitive",
-        "requested": "[0.41.0, )",
-        "resolved": "0.41.0",
-        "contentHash": "jrWZaf4JFtxFuUQJ7h2/kLTs3pRvlw1uFPQ+Btk0SQKR5U7kYh1482qjv2eTR2QPqZyih0k0bqWZyPSLANcu/A=="
+        "requested": "[0.42.0, )",
+        "resolved": "0.42.0",
+        "contentHash": "s82tGUIDwmgOtHcOlcijE/Gf2NbmB8pjOPwdWwpTCTO5Rda7/DGeAkhoGnjKM39sUAfY848Pe2GntLtvLHCiZw=="
       },
       "DiffEngine": {
         "type": "CentralTransitive",
