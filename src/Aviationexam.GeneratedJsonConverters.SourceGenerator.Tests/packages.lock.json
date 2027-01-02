@@ -487,13 +487,13 @@
       },
       "Verify": {
         "type": "CentralTransitive",
-        "requested": "[33.9.4, )",
-        "resolved": "33.9.4",
-        "contentHash": "JITHFsyXk4L7H3aJBJ//Os7RRawehltwqMb+5MrKWC3xv34ILTXpb2MkQjMxiIMhtGuQrgWBTPme31ykl2xG9w==",
+        "requested": "[33.10.0, )",
+        "resolved": "33.10.0",
+        "contentHash": "cCTiQvq3MDwSZp2VK/HGlweaxM8d2+RDzlM9/hH+LUDQ0uiAmDR7EdEIXZyOAjau0AMY0+tvTC6h4O02tShGpg==",
         "dependencies": {
-          "Argon": "0.41.0",
-          "DiffEngine": "21.2.4",
-          "SimpleInfoName": "3.2.1"
+          "Argon": "0.42.0",
+          "DiffEngine": "21.3.0",
+          "SimpleInfoName": "3.2.2"
         }
       },
       "xunit.v3.assert": {
@@ -1042,13 +1042,13 @@
       },
       "Verify": {
         "type": "CentralTransitive",
-        "requested": "[33.9.4, )",
-        "resolved": "33.9.4",
-        "contentHash": "JITHFsyXk4L7H3aJBJ//Os7RRawehltwqMb+5MrKWC3xv34ILTXpb2MkQjMxiIMhtGuQrgWBTPme31ykl2xG9w==",
+        "requested": "[33.10.0, )",
+        "resolved": "33.10.0",
+        "contentHash": "cCTiQvq3MDwSZp2VK/HGlweaxM8d2+RDzlM9/hH+LUDQ0uiAmDR7EdEIXZyOAjau0AMY0+tvTC6h4O02tShGpg==",
         "dependencies": {
-          "Argon": "0.41.0",
-          "DiffEngine": "21.2.4",
-          "SimpleInfoName": "3.2.1"
+          "Argon": "0.42.0",
+          "DiffEngine": "21.3.0",
+          "SimpleInfoName": "3.2.2"
         }
       },
       "xunit.v3.assert": {
@@ -1629,13 +1629,13 @@
       },
       "Verify": {
         "type": "CentralTransitive",
-        "requested": "[33.9.4, )",
-        "resolved": "33.9.4",
-        "contentHash": "JITHFsyXk4L7H3aJBJ//Os7RRawehltwqMb+5MrKWC3xv34ILTXpb2MkQjMxiIMhtGuQrgWBTPme31ykl2xG9w==",
+        "requested": "[33.10.0, )",
+        "resolved": "33.10.0",
+        "contentHash": "cCTiQvq3MDwSZp2VK/HGlweaxM8d2+RDzlM9/hH+LUDQ0uiAmDR7EdEIXZyOAjau0AMY0+tvTC6h4O02tShGpg==",
         "dependencies": {
-          "Argon": "0.41.0",
-          "DiffEngine": "21.2.4",
-          "SimpleInfoName": "3.2.1"
+          "Argon": "0.42.0",
+          "DiffEngine": "21.3.0",
+          "SimpleInfoName": "3.2.2"
         }
       },
       "xunit.v3.assert": {
@@ -2177,13 +2177,13 @@
       },
       "Verify": {
         "type": "CentralTransitive",
-        "requested": "[33.9.4, )",
-        "resolved": "33.9.4",
-        "contentHash": "JITHFsyXk4L7H3aJBJ//Os7RRawehltwqMb+5MrKWC3xv34ILTXpb2MkQjMxiIMhtGuQrgWBTPme31ykl2xG9w==",
+        "requested": "[33.10.0, )",
+        "resolved": "33.10.0",
+        "contentHash": "cCTiQvq3MDwSZp2VK/HGlweaxM8d2+RDzlM9/hH+LUDQ0uiAmDR7EdEIXZyOAjau0AMY0+tvTC6h4O02tShGpg==",
         "dependencies": {
-          "Argon": "0.41.0",
-          "DiffEngine": "21.2.4",
-          "SimpleInfoName": "3.2.1"
+          "Argon": "0.42.0",
+          "DiffEngine": "21.3.0",
+          "SimpleInfoName": "3.2.2"
         }
       },
       "xunit.v3.assert": {
